@@ -1,0 +1,4 @@
+[project]
+name = "cereb"
+version = "0.1.0"
+description = "cereb - san list for TLS certificates, in Python"
